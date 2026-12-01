@@ -29,7 +29,7 @@
 *   **Material:** Stiff straw, wooden skewer, scissors, tape.
 *   **Build:** Make a triangle with the straw. Spin it in water.
 *   **The Question:** "Whatever pushes the water *up* the straw against gravity?"
-*   *Reference:* [Arvind Gupta - Simple Sprinkler](http://www.arvindguptatoys.com/toys/simplesprinkler.html)
+*   *Reference:* [Arvind Gupta - Toys from Trash (straw sprinkler build)](https://www.youtube.com/watch?v=YOllmFfELT8)
 
 ---
 
@@ -48,7 +48,7 @@
 *   **Build:** Tape straw to straight edge (sight). Hang string from center.
 *   **The Use:** Look at a tree top through the straw. Read the angle on the string.
 *   **The Question:** "How can we measure the height of that building without a ladder? (Triangulation)."
-*   *Reference:* [DIY Clinometer/Theodolite](https://www.instructables.com/Simple-Clinometer/)
+*   *Reference:* [DIY Clinometer/Theodolite](https://www.instructables.com/Basic-Clinometer-From-Classroom-Materials)
 
 **3. The Erosion Tray (River Physics)**
 *   **Material:** Plastic tray, sand/soil, water bottle with pinhole.
@@ -74,7 +74,7 @@
     *   *Outer Layer:* The Normal World.
     *   *Middle Layer:* The Problem/Struggle.
     *   *Inner Core:* The Secret/Lesson.
-*   **Reference:** [DIY Explosion Box Card](https://www.instructables.com/Explosion-Box-Card/)
+*   **Reference:** [DIY Explosion Box Card](https://www.instructables.com/SURPRISE-Box-in-a-box-Explosion-Box-Card)
 
 **3. The Spinning Sentence Engine (Syntax)**
 *   **Material:** Toilet paper rolls, Wire hanger.
@@ -86,7 +86,7 @@
 *   **Material:** Two paper circles (one smaller), split pin.
 *   **build:** Write Alpha A-Z on both rims. Offset them.
 *   **The Game:** "Encode a 3-word summary of the chapter. Can I break your code?"
-*   *Reference:* [Caesar Cipher Wheel](https://www.simonsfoundation.org/unavailable/) (Search "Caesar Cipher Wheel Template")
+*   *Reference:* [Caesar Cipher Wheel](https://www.stemlittleexplorers.com/en/how-to-make-cipher-wheel) (Search "Caesar Cipher Wheel Template" for other printable versions)
 
 ---
 
