@@ -16,7 +16,7 @@
 *   **Build:** Tape angled straw pieces to wings. Thread string. Pull ends apart.
 *   **The Struggle:** Tuning the angle. If too steep, it jams. If too flat, it slides.
 *   **The Question:** "Why does pulling *down* make it go *up*?"
-*   *Reference:* [Arvind Gupta - Climbing Butterfly](http://www.arvindguptatoys.com/toys/climbingbutterfly.html)
+*   *Reference:* [Arvind Gupta - Climbing Butterfly](https://www.arvindguptatoys.com/toys/climbingbutterfly.html)
 
 **2. The Cartesian Diver (Pressure/Density)**
 *   **Material:** Plastic bottle (full of water), Pen cap + Clay (or a ketchup packet).
@@ -56,6 +56,12 @@
 *   **The Observation:** Watch the "river" curve (Meander) and pile up at the end (Delta).
 *   **The Question:** "Why is the river not straight?"
 
+**4. The Rain Gauge (Measuring Weather)**
+*   **Material:** A plastic bottle, scissors, a ruler, sticky tape, a marker.
+*   **Build:** Cut the bottle in half. Keep the top half, snip off the neck and cap so you have a wide open funnel. Tape that funnel's neck down into the bottom half of the bottle — that is your measuring cylinder. Mark every centimetre on the cylinder. Stand it outside in the open, level, away from walls.
+*   **The Struggle:** Wind blows rain straight out of the funnel mouth. And one gauge in one place is a *sample*, not the weather.
+*   **The Question:** "Your gauge says 3mm. It rained for two hours. Was that a lot — and how would you know?" (Feeds straight into Block 3: How Big, How Sure? — read it every morning at the same time for two weeks and you have a data set.)
+
 ---
 
 ## 📚 English Literature (The "Literary Maker")
@@ -87,6 +93,12 @@
 *   **build:** Write Alpha A-Z on both rims. Offset them.
 *   **The Game:** "Encode a 3-word summary of the chapter. Can I break your code?"
 *   *Reference:* [Caesar Cipher Wheel](https://www.stemlittleexplorers.com/en/how-to-make-cipher-wheel) (Search "Caesar Cipher Wheel Template" for other printable versions)
+
+**5. The Shadow Puppets (Light, Scale & Seeing)**
+*   **Material:** A bedsheet or large sheet of paper, a torch, two characters cut from stiff card, two sticks to hold them.
+*   **Build:** Hang the sheet in a doorway or a corner so it is taut. Torch behind it. The characters go behind the sheet, between the torch and the cloth.
+*   **The Struggle:** The torch has to be behind *and* to one side, or the characters cast their own shadows onto the cloth and the audience sees nothing but a smudge. Then it is fiddly to keep them the right size.
+*   **The Question:** "You've made the shadow twice as big. Did the character get bigger? What did you actually change — the character, the distance, or the light?" (A shadow is a lie about size. It also connects to the CCTV prompt in English, and to Block 6: Light, Heat & Machines.)
 
 ---
 

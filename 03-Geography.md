@@ -47,6 +47,10 @@
 **The "Treasure Hunt"**
 "Hide a coin in the living room. Draw a map with 'X marks the spot'. Give it to me. If I can find it using *only* the map, you win."
 
+**The "Salt Map"**
+"Sculpt the mountains on your [Maker's Lab](06-Makers-Lab.md) map. Show where the river flows."
+*   *Check:* "You poured rain on one spot. Where did the water end up — and why not where you expected?"
+
 ---
 
 ## 🌦️ Mode 4: The Weather Watcher (Climate)
