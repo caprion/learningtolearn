@@ -43,3 +43,20 @@ Simple prompts for daily learning interactions. Click subject headers for full d
 *   **Science:** Climbing Butterfly, Cartesian Diver, Straw Sprinkler.
 *   **Geography:** Salt Dough Relief Map, Rain Gauge.
 *   **English:** Cipher Wheel, Shadow Puppets.
+
+---
+
+## The Spine Layer
+
+These are the daily texture. When a fortnight block is running, the block pulls the threads — see [08-Deep-Dive-Framework](08-Deep-Dive-Framework.md) and [10-Blocks](10-Blocks-01-08.md).
+
+| Block | The one thing to ask | Where it lives |
+| --- | --- | --- |
+| 1. The Teller | "What is the author trying to do to me? Prove it." | [09](09-Reading-System.md) |
+| 2. Steal the Voice | "Which two moves did the most work?" | [09](09-Reading-System.md) |
+| 3. How Big, How Sure? | "Give me your number. Now tell me how sure you are." | [10](10-Blocks-01-08.md) |
+| 4. Graphs That Lie | "Is it the data or the drawing doing the persuading?" | [10](10-Blocks-01-08.md) |
+| 5. Kitchen Lab | "Write the hypothesis *before* the result." | [10](10-Blocks-01-08.md) |
+| 6. Light, Heat & Machines | "Where does the energy go?" | [10](10-Blocks-01-08.md) |
+| 7. The Investigation | "Convince me using only the evidence." | [10](10-Blocks-01-08.md) |
+| 8. Patterns & Chance | "What can I predict, and what can I only describe?" | [10](10-Blocks-01-08.md) |

@@ -10,7 +10,7 @@
 *Target: Proportional reasoning and real-world measurement.*
 
 **The "Recipe Disaster" (Scaling)**
-"This recipe for Maggi/Dal/Cake feeds 3 people. Tonight, 5 cousins are coming suitable guests (Total 8). Go get the ingredients/spoons."
+"This recipe for dal/idli batter/cake feeds 3 people. Tonight, 5 cousins are coming suitable guests (Total 8). Go get the ingredients/spoons."
 *   *Prompt:* "How much water do we need exactly? Use the real cups to show me. Is it double? Less than double?"
 
 > **Parent Self-Check:**
@@ -59,7 +59,7 @@
 *   *Reasoning:* (Cars = 4, Autos = 3, Bikes = 2).
 
 **The "Crowd Counter"**
-"Imagine a cricket stadium (like Wankhede/Chinnaswamy). If every person buys one samosa, how many trucks of potatoes do we need?"
+"Imagine a cricket stadium (like the one near your house). If every person buys one samosa, how many trucks of potatoes do we need?"
 *   *Steps:* Stadium capacity -> Samosas -> Potatoes per samosa -> Potatoes per truck.
 
 **The "Hair" Question**

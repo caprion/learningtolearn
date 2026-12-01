@@ -13,7 +13,7 @@
 ## 🧠 Parent's Guide (The "Why")
 *   **The "Gossip" Effect:** Humans are wired to remember social information (who did what to whom). Frame questions as "secrets" or "gossip."
 *   **Procedural > Declarative:** Don't ask *about* the style. Ask them to *steal* the style (Procedural Learning).
-*   **Indian Context:** Use the "Mumbai Transfer" to map abstract British/Fantasy concepts onto their daily reality (Malgudi/Traffic/Monsoon).
+*   **Indian Context:** Use the "Bengaluru Transfer" to map abstract British/Fantasy concepts onto their daily reality (Malgudi/Traffic/Monsoon).
 
 ---
 
@@ -77,10 +77,10 @@
 **The "Translation" Board**
 "Translate this fancy sentence into:
 1.  How *you* speak to your friends.
-2.  How a Mumbai traffic cop would say it.
+2.  How a Bengaluru traffic cop would say it.
 3.  How a strict news reader would say it."
 
-**The "Indian Remix" (The Mumbai Transfer)**
+**The "Indian Remix" (The Bengaluru Transfer)**
 "If this story happened in India..."
 *   *Food:* Instead of Treacle Tart/Scones? (e.g., Gulab Jamun, Samosa)
 *   *Travel:* Instead of the Knight Bus? (e.g., A magical Auto-Rickshaw).

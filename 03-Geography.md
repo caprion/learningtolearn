@@ -14,12 +14,12 @@
 1.  Zoom out to the Building.
 2.  Zoom out to the Street (What shops are nearby?).
 3.  Zoom out to the City (Where is the Sea/River?).
-4.  Zoom out to the State (Maharashtra/Karnataka...).
+4.  Zoom out to the State (your state...).
 5.  Zoom out to India.
 6.  Zoom out to Earth.
 
 **The "Detective Journey" (Cardinal Directions)**
-"If you are in [Current City] and you fly straight **South**, what happens?"
+"If you are in [Your City] and you fly straight **South**, what happens?"
 *   *Prompt:* "Which state do you hit next? Do you hit an ocean? If you keep going, do you hit Antarctica?"
 
 ---

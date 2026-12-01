@@ -38,9 +38,9 @@
 
 **1. The Salt Dough Relief Map (Topography)**
 *   **Material:** Flour (2 cups), Salt (1 cup), Water (1 cup). Paint. Cardboard base.
-*   **Build:** Don't draw India. *Sculpt* India. Make the Himalayas high. Make the Deccan Plateau flat but raised.
-*   **The Struggle:** Scale. Are the Himalayas really that tall compared to the distance to Delhi?
-*   **The Question:** "If I pour water (rain) strictly on the Himalayas, show me where the rivers will run."
+*   **Build:** Don't draw a map. *Sculpt* the terrain. Make the Western Ghats steep and high. Make the Deccan Plateau flat but raised.
+*   **The Struggle:** Scale. Are the Western Ghats really that tall compared to the distance to the coast?
+*   **The Question:** "If I pour water (rain) strictly on the Western Ghats, show me where the rivers will run — and where would a city like Bengaluru flood first?"
 *   *Reference:* [Salt Dough Recipe](https://www.learning4kids.net/2012/12/09/how-to-make-salt-dough-recipe/)
 
 **2. The "Trash-Theodolite" (Surveying Tool)**
