@@ -1,6 +1,6 @@
 # The Deep-Dive Framework
 
-The spine layer: one topic every fortnight, taken seriously.
+An optional planning menu for longer investigations. If you're new here, [start with one question](12-Two-Week-Starter.md). Use only the pieces that help your child take the next step.
 
 ---
 
@@ -8,64 +8,56 @@ The spine layer: one topic every fortnight, taken seriously.
 
 | | **Texture** (files 00–07) | **Spine** (files 08–11) |
 |---|---|---|
-| What it is | Short prompts in the middle of daily life | One deep topic per fortnight |
+| What it is | Short prompts in the middle of daily life | One question explored over time |
 | Indexed by | *Context* — kitchen, market, road | *Topic* — cells, graphs, forces |
-| Length | 10–20 minutes | Two weeks |
-| Output | A question she can't put down | A thing that exists at the end |
-| Parent's job | Curious adult | Guide, examiner, curator |
+| Length | One exchange or more | As long as it's useful |
+| Output | None required | An explanation, build or next question, if useful |
+| Parent's job | Curious adult | Guide and resource finder |
 
 The texture's weakness is that its prompts float — nothing accumulates.
 The spine's weakness is that it can start to feel like school.
 
-**Run both.** The texture is the habit; the spine is what the habit accumulates into.
+Short nudges can stand on their own. Follow one into a longer investigation if your child wants to return to it.
 
 ---
 
 ## What "Deep" Actually Means
 
-Depth is **not** more activities, more facts, or a longer reading list. It is **conceptual density**: the number of transferable ideas she can carry out of the fortnight and into a situation she has never met.
+Depth can mean understanding one idea well enough to explain why it works or use it somewhere new. Facts from a book and a method practised with an adult both help build that understanding.
 
 Three kinds of knowledge:
 
-| Kind | What it is | Where a 10-year-old lives |
+| Kind | What it is | Example |
 |---|---|---|
-| **Declarative** | facts, terms, "what is X" | School. Textbooks. |
-| **Procedural** | how-to, methods, skills | School. The Maker's Lab. |
-| **Conceptual** | big ideas, relationships, "why does this connect to that" | **Almost nowhere. This is the gap.** |
+| **Declarative** | facts, terms | Air can contain water vapour. |
+| **Procedural** | how-to, methods, skills | Compare a chilled glass with one at room temperature. |
+| **Conceptual** | ideas, relationships | Cooling can turn water vapour into liquid. |
 
-Most of what a child does is declarative + procedural. A deep dive is defined by conceptual density.
+### What to notice after an investigation
 
-### The three tests at the end of a block
-
-A block is **deep** only if she can do all three:
-
-1. **State it** — say 2–4 big ideas in her own words. Not a definition recited.
-2. **Move it** — answer the block's essential question **in a situation that was never rehearsed.**
-3. **Have changed** — say "I used to think X. Now I think Y. Because Z."
-
-> **If she can do 1 but not 2, she had a good lesson. If she cannot do 3, nothing landed.**
+Can your child explain one idea in their own words, use it in a nearby situation, or choose a useful next step? Note how much help they needed. The evidence might change an idea, support it, or leave the question open.
 
 ---
 
-## The Nine Non-Negotiables
+## Practices to borrow
 
-Not tips. Constraints. If a session violates one, change the session.
+Start with the practice that helps the current question. These are options, not a checklist.
 
-**1. Hard now, easier later.** Retrieval beats re-reading. Interleave beats blocking. Space beats cramming. A fortnight block should mix problem types inside one session, not do six fractions in a row.
+**1. Recall after a gap.** Ask what your child remembers before opening the book again. Give a cue or consult the source together if needed.
 
-**2. Concrete → picture → abstract.** At this age, abstract reasoning is still arriving. **Every new abstract step needs a physical handle first.** This is why the Maker's Lab exists. Do not skip it.
+**2. Connect concrete and abstract.** A real object, picture or worked example can make a new idea easier to grasp.
 
 **3. Retrieval and production, not recognition.** "What happened?" is weak. "Explain it to me as if I'm nine" is strong. The repo's *Gossip Auntie* and *Alien Visitor* prompts are already the good version — use them.
 
 **4. Watch one, do one together, then two alone.** For any new skill: model it, do it jointly, then hand it over.
 
-**5. Interleave.** Alternate lenses within a block: measure → read → build → measure.
+**5. Compare examples.** When two cases look different but share an idea, put them side by side and talk about what stays the same.
 
-**6. Space.** The fortnightly cadence *is* a spacing schedule. Add one rule: open every block by revisiting the previous block's big idea for 60 seconds.
+**6. Revisit in context.** If the idea comes up again a few days later, see if your child recognises it before you point it out.
 
 **7. Teach her the meta-vocabulary.** She should be collecting the words: *hypothesis, evidence, inference, model, variable, unit, estimate, ratio, rate, proportion, pattern, function, trade-off, constraint, uncertainty, precision, bias, claim, reasoning.* Naming a concept is what lets her build on it next year.
 
-**8. Vary the audience.** She should have to explain the thing to someone with a stake: a cousin, a grandparent, a classmate, a neighbour. Understanding that survives an audience is understanding; understanding that only survives your kitchen table is not.
+**8. Try an audience if invited.** Explaining something to someone who wasn't there can reveal which steps still need to be made clear.
 
 **9. Let "I don't know" be the goal.** Say it out loud, and find out together. You will run out of depth; that is the most valuable thing you can model.
 
@@ -73,7 +65,7 @@ Not tips. Constraints. If a session violates one, change the session.
 
 ## The Topic Rubric
 
-Score each candidate 0–2 on each row. **Take the highest total.** Rows 1, 4 and 6 must all score 2.
+Start with a question your child wants to pursue. Use the rows below for ideas if you need them. You don't need a build, a long runway or a connection to every subject.
 
 | # | Criterion | 0 | 1 | 2 |
 |---|---|---|---|---|
@@ -87,13 +79,13 @@ Score each candidate 0–2 on each row. **Take the highest total.** Rows 1, 4 an
 | 8 | **School alignment** — reinforces the chapter she's doing right now | fights school | neutral | doubles as revision |
 | 9 | **Artefact** — something exists at the end that she can show | none | weak | strong |
 
-**Never pick:** drills without concepts (times tables, spelling lists, long division); topics she's already strong at in school; anything with no physical handle; anything that only works on a worksheet.
+Practising a skill may help with a question. It doesn't need to become the investigation itself.
 
 ---
 
 ## The Block Spec
 
-One page, written *before* the block starts. Ten minutes of your time, and it is what stops the fortnight dissolving into random good days.
+For a longer investigation, fill in only the fields that save you time or help the child plan.
 
 ```
 BLOCK:            ____________________  (two weeks)
@@ -105,33 +97,33 @@ RESOURCES:            (max 3, pre-screened by you)
 CONCRETE HANDLE:      (what she touches first)
 BUILD:                (junk list + what the STRUGGLE teaches)
 SESSIONS:             (4 deep sessions, one line each)
-TRANSFER TASK:        (a new context — the real test)
+TRANSFER EXAMPLE:     (a nearby context where the same idea might help)
 ARTEFACT:             (what exists at the end; who sees it)
-ORALITY PROMPT:       (the question she must answer without notes)
-BELIEF-CHANGE LINE:   ("I used to think… now I think… because…")
+DISCUSSION PROMPT:    (what would be useful to talk through?)
+EVIDENCE NOTE:        (what did we find out or leave open?)
 ```
 
-**The transfer task and the belief-change line are not optional.** Everything else can flex.
+For a small investigation, a question and a way to check it are enough. Keep a note, artefact or transfer example only if it helps.
 
 ---
 
 ## The Weekly Rhythm
 
-A workable week is **4–5 hours of engagement**, most of it light.
+Here is the longer routine for families who enjoy regular project time. There is no time target; one short investigation can be enough.
 
-### In the car (2–3 hrs) — audio and talk, never reading
+### In the car
 
 | Ritual | Time | What it does |
 |---|---|---|
 | **Curator run** | 20 min | *You* read ahead. This is your curation time. |
 | **Predict the reveal** | 10 min | Pause 2 min before a surprise. She guesses *and says why*. Then press play. |
-| **Read-aloud together** | 15 min | She reads, you push back. Prosody, comprehension, and an audience. |
+| **Listen together** | 15 min | Listen to a short passage and compare what you noticed, if there's interest. |
 | **Argue with the author** | 10 min | You take the opposite side of a book she loved. |
 | **Spaced retrieval** | 5 min | "Two weeks ago we learned X. What's the trick?" |
 
-> **Why the car is the best teaching slot you have:** she's captive, you're present, and there's nothing else to do. Motion sickness and screens are why reading doesn't happen here — so don't try.
+Trips can be a time to talk or listen if everyone wants to. They can also just be trips.
 
-### At home (2 hrs)
+### At home
 
 | | Time | What it does |
 |---|---|---|
@@ -140,16 +132,16 @@ A workable week is **4–5 hours of engagement**, most of it light.
 | **Artefact sprint** | 45 min × 1 (fortnight 2) | She finishes and shows it to a real audience |
 | **Texture nudges** | 10–20 min × 3–4 | Files 00–07, unchanged |
 
-### The tutorial — the one session that matters
+### Talk it through
 
-She explains what she did or learned. You do **not** check whether she got it right. You object.
+Listen to what your child tried. Ask for the evidence and offer a hint, an explanation or a worked example if they need one. Choose a prompt if it helps the conversation:
 
 **Your three stock objections:**
 - "I don't buy that — what makes you say so?"
 - "How would you know if that were false?"
 - "You said X earlier and now Y. What changed your mind?"
 
-If she can answer those without notes, she has it. If she can't, you have found the next 20 minutes.
+If an explanation is shaky, try a smaller example together or return to it another day.
 
 ---
 
@@ -169,15 +161,15 @@ The spine of the whole programme, and it is cheap. One page per big idea, all ye
 
 ## Assessment Without Grades
 
-Five signals. None of them marks.
+Possible signals. Pick one if it tells you something useful.
 
-1. **Belief change** — did a model in her head actually change?
+1. **Evidence**: what did a result confirm, change or leave open?
 2. **Transfer** — new context, no rehearsal, still works.
 3. **Orality** — explains it aloud, without notes, and survives two objections.
 4. **Artefact** — does it exist, does it *work*, does it teach a third party.
 5. **Vocabulary** — can she define and correctly *use* five new terms from the block.
 
-> **If 4 succeeds and 2 fails, she built something she doesn't understand.** That is worth catching — and worth saying out loud, kindly. "This is great. Now let's find out whether it still works if I change one thing."
+If a build works but a new example doesn't make sense yet, compare the two cases together. That is a chance to teach, not a verdict on the build.
 
 ---
 
@@ -193,7 +185,7 @@ Deepest learning usually *is* the syllabus, approached sideways. Check her schoo
 | Science | states of matter, **pollination & plant reproduction**, sound, **light & shadows**, **work & energy**, **simple machines**, human body | 5 (Kitchen Lab), 6 (Light, Heat & Machines), 7 (The Investigation) |
 | English | prose, **poetry**, **drama**, diary entries, reports, picture-based texts, comprehension & inference, **drafting, revising, editing**, **oral work**, short presentations | 1 (The Teller), 2 (Steal the Voice), 4 (Graphs That Lie), 7 (The Investigation) |
 
-Roughly **70% of the deep dive is on-syllabus revision delivered as investigation rather than exercise.**
+Use the school's current chapter as a source of background knowledge when it fits. The [curriculum and research notes](13-Inquiry-Research.md) explain what can be borrowed across frameworks.
 
 **Three school habits worth borrowing wholesale:**
 - *English:* "a good answer combines the idea from the passage with the student's own sentence."
@@ -225,10 +217,10 @@ Give AI the jobs it is good at. Keep it away from the job it is dangerous at.
 ## Guardrails
 
 1. **If it feels like school, it is dead.** Never say "let's do science." Call a block by its project name.
-2. **One block per fortnight. One artefact per block.** More is worse.
+2. Keep at most one active investigation. Finish when the question is answered or interest fades. An artefact is optional.
 3. **Don't fight the teacher.** Align to the current chapter so this reads as depth, not as a parallel curriculum.
-4. **Parent exhaustion is the #1 failure mode.** If 4–5 hours a week is not real, drop to **one block a month**. A month of depth beats a fortnight of noise.
-5. **Don't let it become a performance project.** The artefact needs an audience, but if she only cares about showing it off, slow down.
+4. If the time or effort doesn't fit, do less. There's no missed work to make up.
+5. Share a build or sketch if your child wants an audience.
 6. **The texture stays sacred.** If a nudge ever feels like homework, the nudge is wrong.
 7. **A bored child learns nothing.** Stop for the day. Come back tomorrow.
 

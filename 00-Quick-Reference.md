@@ -2,6 +2,8 @@
 
 Simple prompts for daily learning interactions. Every row names the prompt exactly as it appears in the file, so you can find it in two seconds.
 
+Pick one that fits what you're already doing. If it turns into a question your child wants to follow, try the [two-week starter](12-Two-Week-Starter.md).
+
 ## [Mathematics](01-Mathematics.md)
 
 | Prompt | In | Say this | Context |

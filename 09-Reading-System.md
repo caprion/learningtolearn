@@ -110,7 +110,7 @@ Good pairs for this age:
 | Theme | Pair |
 |---|---|
 | A child alone in an unfamiliar place | *Kensuke's Kingdom* (Morpurgo) · *The Little Prince* (Saint-Exupéry) |
-| Told by an unreliable voice | *Coraline* (Gaiman) · *The Graveyard Book* (Gaiman) |
+| The rules of a strange world | *Coraline* (Gaiman) · *The Graveyard Book* (Gaiman) |
 | Fairness, and who deserves it | *Holes* (Sachar) · *The One and Only Ivan* (Applegate) |
 | A place seen from the inside | *Malgudi Days* (Narayan) · *The Blue Umbrella* (Bond) |
 
@@ -144,7 +144,7 @@ Fifteen books, grouped by the job they do. Replace freely — this is a starting
 **Global — for voice and point of view**
 | Book | Why it's here |
 |---|---|
-| Neil Gaiman — *The Graveyard Book* | **Nine chapters, nine different narrators.** The single best point-of-view teacher for this age. |
+| Neil Gaiman — *The Graveyard Book* | Ask what Bod knows about the graveyard's rules and what the reader suspects before he does. |
 | Neil Gaiman — *Coraline* | Two worlds, two voices, one very persuasive liar. |
 | Kate DiCamillo — *The Tale of Despereaux* | A mouse with a *formal* voice. Superb for voice analysis. |
 | Katherine Rundell — *The Explorer* | A twelve-year-old's voice, and she is the narrator. |

@@ -1,15 +1,15 @@
 # Session Rituals
 
-Two layers, both cheap.
+Start with [one nudge and one optional follow-up](12-Two-Week-Starter.md). The routines below are a menu for families who already want more time together, not a minimum schedule.
 
 ---
 
 ## The Texture Layer
 
 **Structure:**
-*   **Frequency**: 3-4 times per week.
-*   **Time**: 10-20 minutes.
-*   **Focus**: Rotate subjects based on interest — but if a fortnight block is running, let it pull the threads.
+*   **When**: An ordinary moment you already share.
+*   **Time**: One exchange. Continue only if there is interest.
+*   **Focus**: Whatever your child noticed, or one prompt that fits the moment.
 
 These are the prompts in files 00-07. Opportunistic, screen-free, and they never carry a deliverable.
 
@@ -18,29 +18,29 @@ These are the prompts in files 00-07. Opportunistic, screen-free, and they never
 ## The Spine Layer
 
 **Structure:**
-*   **Frequency**: one deep session a week, plus one tutorial, plus (every second week) an artefact sprint.
-*   **Time**: 45 + 20 + 45 minutes.
-*   **Focus**: the current block, from [10-Blocks](10-Blocks-01-08.md).
+*   **When**: Your child wants to come back to a question.
+*   **Time**: Start with about 15 minutes. A longer session, discussion or build can wait until it helps.
+*   **Focus**: The question you're following. Borrow an activity from [10-Blocks](10-Blocks-01-08.md) if it fits.
 
-**Plus the car layer** — audio and talk only, never reading. See [08-Deep-Dive-Framework](08-Deep-Dive-Framework.md#the-weekly-rhythm).
+Conversation or audio on a trip is optional too. See [the longer routine](08-Deep-Dive-Framework.md#the-weekly-rhythm) for examples.
 
 ---
 
 ## Logging
 
-Use a notebook or a markdown file to track engagement. The goal is not grades, but simple progression.
+Skip logging in the starter trial, or jot one private line about what made it easier to start. For a longer investigation, pick a note or template only if it helps you decide what to do next.
 
 | Date | Subject | Prompt / Activity | Observation |
 | --- | --- | --- | --- |
 | | | | |
 
-**The four logs worth keeping** (templates in [11-Notebook-Templates](11-Notebook-Templates.md)):
+**Optional notes** (templates in [11-Notebook-Templates](11-Notebook-Templates.md)):
 
 | Log | What it answers | How often |
 | --- | --- | --- |
-| **Session log** (above) | What worked, and when | every session |
-| **Belief-change log** | Did anything actually change in her head? | once a block |
-| **Tutorial log** | Where does she get stuck, and in what way? | weekly |
+| **Session log** (above) | What worked, and when | when it helps |
+| **Belief-change log** | What did the evidence confirm, change or leave open? | after a useful finding |
+| **Tutorial log** | What kind of help made the next step possible? | after a useful conversation |
 | **Reject log** | Which books did she quit, and what should I re-curate? | as it happens |
 
 ---

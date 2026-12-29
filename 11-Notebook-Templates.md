@@ -1,12 +1,12 @@
 # Notebook Templates
 
-Print these or copy them into a notebook. One notebook, four sections, one year.
+Copy a template only if it helps with a longer investigation. The [starter](12-Two-Week-Starter.md) doesn't need a notebook.
 
 ---
 
 ## 1. The Two-Column Page
 
-One page per big idea. This is the spine of the whole programme.
+Use a row for an idea you want to revisit. Leave columns blank if they don't help.
 
 ```
 BIG IDEA: ______________________________________
@@ -22,13 +22,13 @@ BIG IDEA: ______________________________________
 - Column 1 is the textbook. Columns 2–5 are hers.
 - "Where it hurts" is the column nobody expects and the one that teaches the most — friction, gravity, heat loss, market change, cost. Find one where it *hurts* and one where it *helps*.
 - "My own example" must be **hers**: her house, her school, her city, her day.
-- If she can't fill in all five, she doesn't have the concept yet. Go and get a physical handle.
+- An empty column can suggest another example to explore together. It isn't a score.
 
 ---
 
 ## 2. The Belief-Change Log
 
-One line per block, per lens. This is the assessment that matters most.
+Optional record of what a result supported, changed or left open.
 
 ```
 Date: ________   Block: ____________________
@@ -37,12 +37,12 @@ I used to think: ____________________________________________________
 
 Now I think: ________________________________________________________
 
-What changed my mind: ________________________________________________
-
 The evidence was: ____________________________________________________
+
+What I still don't know: _____________________________________________
 ```
 
-**Why it works:** it forces a *before* and an *after*, so a fortnight of nothing shows up as an empty log — visible without a single mark.
+An idea can stay the same if the evidence supports it. An inconclusive result is worth noting too.
 
 ---
 

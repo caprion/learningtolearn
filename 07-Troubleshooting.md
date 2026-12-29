@@ -53,7 +53,7 @@ Then: Google it together, or write the question down and look it up later.
 
 Pick **one subject** based on what you're doing today. Pick **one prompt** from that subject. That's it.
 
-**Target:** 3-4 prompts per week, not 3-4 per day. This is a slow drip, not a firehose.
+One prompt is enough. If you forget it, try a cue tied to a moment that already happens. The [starter](12-Two-Week-Starter.md) has examples. There is no weekly quota.
 
 ---
 
