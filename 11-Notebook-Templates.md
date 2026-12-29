@@ -1,6 +1,6 @@
 # Notebook Templates
 
-Copy a template only if it helps with a longer investigation. The [starter](12-Two-Week-Starter.md) doesn't need a notebook.
+Copy a template only if it helps with a longer investigation. Older, optional material. The [question board](12-Question-Board.md) doesn't need a notebook.
 
 ---
 

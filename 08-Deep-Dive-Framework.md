@@ -1,6 +1,6 @@
 # The Deep-Dive Framework
 
-An optional planning menu for longer investigations. If you're new here, [start with one question](12-Two-Week-Starter.md). Use only the pieces that help your child take the next step.
+An optional planning menu for longer investigations. Older, optional material. If you're new here, start with the [question board](12-Question-Board.md) and [projects](14-Projects.md). Use only the pieces that help your child take the next step.
 
 ---
 

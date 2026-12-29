@@ -1,6 +1,6 @@
 # Session Rituals
 
-Start with [one nudge and one optional follow-up](12-Two-Week-Starter.md). The routines below are a menu for families who already want more time together, not a minimum schedule.
+Start with the [question board](12-Question-Board.md) and one [project](14-Projects.md) at a time. The routines below are a menu for families who already want more time together, not a minimum schedule.
 
 ---
 

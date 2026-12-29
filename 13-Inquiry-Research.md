@@ -24,6 +24,6 @@ You can recreate parts of inquiry: choosing a question, finding background knowl
 
 For a water chapter, use condensation as the concept and two glasses as a way to check one question. Use maths if it helps interpret observations, not to tick a second subject off a list. A later question about where a neighbourhood's water comes from might need maps, readings or interviews instead. Use the method that answers the question.
 
-Start with the [two-week trial](12-Two-Week-Starter.md). Judge the routine first by whether it was easy to begin again and whether the child took over a small step. That is a feasibility check, not a test of long-term learning or a reason to add another curriculum.
+Start with the [question board](12-Question-Board.md) and one [project](14-Projects.md). Judge the routine first by whether it was easy to begin again and whether the child took over a small step. That is a feasibility check, not a test of long-term learning or a reason to add another curriculum.
 
 To test the guide with other families, send the starter to a few willing parents without a walkthrough. After a week, ask if they tried anything, what got in the way and whether they used it again. Ask about the parent's experience rather than collecting children's work or personal details. A page view or star can't distinguish someone who tried it from someone who bookmarked it.
